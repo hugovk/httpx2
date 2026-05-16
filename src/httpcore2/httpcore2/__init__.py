@@ -1,5 +1,3 @@
-from importlib.metadata import version
-
 from ._api import request, stream
 from ._async import (
     AsyncConnectionInterface,
@@ -47,6 +45,7 @@ from ._sync import (
     HTTPProxy,
     SOCKSProxy,
 )
+from ._version import __version__ as __version__
 
 # The 'httpcore2.AnyIOBackend' class is conditional on 'anyio' being installed.
 try:
@@ -130,9 +129,6 @@ __all__ = [
     "ReadError",
     "WriteError",
 ]
-
-__version__ = version("httpcore2")
-
 
 __locals = locals()
 for __name in __all__:

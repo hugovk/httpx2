@@ -57,6 +57,13 @@ Changelog = "https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELO
 Homepage = "https://github.com/pydantic/httpx2"
 Source = "https://github.com/pydantic/httpx2/blob/main/src/httpcore2"
 
+[tool.hatch.build.hooks.version]
+path = "httpcore2/_version.py"
+template = """\
+# This file is generated at build time from project metadata. Do not edit.
+__version__ = "{version}"
+"""
+
 [tool.hatch.build.targets.sdist]
 include = ["/httpcore2", "/CHANGELOG.md", "/LICENSE.md", "/README.md", "/tests"]
 

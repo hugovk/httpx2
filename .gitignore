@@ -11,3 +11,5 @@ venv*/
 .python-version
 build/
 dist/
+src/httpx2/httpx2/_version.py
+src/httpcore2/httpcore2/_version.py
